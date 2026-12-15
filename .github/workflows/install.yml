@@ -1,0 +1,44 @@
+name: STG Automatic Installer
+
+on:
+  push:
+    paths:
+      - '.github/workflows/install.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  install:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download repository
+        uses: actions/checkout@v4
+
+      - name: Verify STG package
+        run: |
+          echo "88a2b6b07387f6ca1dfb3742119b39733ef6a9f104e94f3c0c3a1a3ff9c6ba8e  STG-V6.1-GitHub.zip" | sha256sum -c -
+
+      - name: Extract STG Architecture
+        run: |
+          unzip -o STG-V6.1-GitHub.zip -x '.github/*'
+
+      - name: Verify Kernel
+        run: |
+          test -f src/STG-Kernel.lua
+          test -d src/modules
+          test -f dist/STG.client.lua
+          python3 build.py
+          echo "STG Kernel installed successfully"
+
+      - name: Publish Architecture
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git add -f dist/
+          git diff --cached --quiet || git commit -m "Install STG V6.1 Kernel Architecture"
+          git push
+          
