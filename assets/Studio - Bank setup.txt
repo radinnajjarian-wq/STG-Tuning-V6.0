@@ -1,0 +1,9 @@
+-- Studio Command Bar, edit mode only. Fill SoundId in Properties after uploading.
+local service=game:GetService('SoundService')
+local folder=service:FindFirstChild('STG54Bank') or Instance.new('Folder')
+folder.Name='STG54Bank';folder.Parent=service
+for _,key in ipairs({"AWE","Borla Exhaust","Daytona","Diesel","Flowmaster","GT","MBRP","Magnaflow","Petrol","RANGEROVERI","Rivian","V10","V12","V16","V4","V6","V8","Valvetronic Designs","W10","W16"}) do
+ if not folder:FindFirstChild(key) then
+  local sound=Instance.new('Sound');sound.Name=key;sound.Parent=folder
+ end
+end

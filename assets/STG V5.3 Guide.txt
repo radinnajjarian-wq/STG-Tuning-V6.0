@@ -1,0 +1,20 @@
+STG Tuning Extras V5.3 • Apex — test build
+
+Use only V5.3, not multiple versions. Install as a LocalScript in StarterPlayer > StarterPlayerScripts in a Roblox Studio experience you control. Start with an empty private test track. Requires compatible PhysicalWheel, suspension, attachment and hinge structures. Client effects do not override authoritative server physics. No Solara or live performance validation.
+
+Plugins > toggle each built-in module separately. Settings and presets are session-only.
+• Dynamic Soft Suspension: lower base stiffness, progressive support under compression and at speed.
+• Working Camber+: reapply altered attachment transforms. Other controllers can still conflict.
+• Fishdih Engines & Gearboxes: enable, then Engine swap > search Fishdih. Gearbox applications are on the Plugins page. M = manual, A = automatic, AM/AMS = automated manual, SA = semi-automatic. All except M use automatic logic. Switching boxes disables Arcade. Reapply an existing preset to restore your old tune. Disabling the catalog hides choices; already applied settings remain.
+• XYZ Slots: save your current tune first. Enable XYZ, Presets > Load 5. The Tier 10 build combines race parts with an experimental forward impulse assist. From rest, hold W on a straight closed track. Targets: 60 mph at 0.2 s, 1000 mph at 23 s. Not measured results. Releasing W cancels assist, not momentum! Allow substantial stopping space. Disable XYZ to stop assist; load another preset to restore normal power.
+• Parking Air: Arcade OFF, automatic ON. Stop, hold P for handbrake and press [ repeatedly to shift D → N → R → P, waiting between shifts. Air lowering and shutdown occur together. Ride height depends on collisions and suspension travel. A pressure-release whoosh stands in for compressor audio.
+
+Controls
+• Hold O for 0.75 s to shut off, then release. Automatic: hold S + O through cranking; release, then ] from N into D. Arcade reselects direction automatically.
+• Manual: hold Q + O, then press D as the key twist. Keep Q + O held through cranking. Q is clutch. With Q held, use [ / ] to shift. R only recovers a stall, not deliberate shutdown.
+• Burnout: from near rest in a forward gear with an ICE, hold Q + W (RWD clutch slip) or P + W (FWD handbrake). Release to stop. No AWD or Dyno burnout mode.
+• Garage: stop and disconnect outdoor Dyno. Drag the preview to orbit, scroll to zoom, W for a simulated pull. The driver is excluded from the preview; no avatar teleport or global invisibility. The car stays parked in the live world.
+• Custom cylinder audio: optional. X.clips holds candidate audio IDs. 6 and 8 use dedicated clips, other counts use a pitch-adjusted common loop. Add licensed overrides by cylinder number. Unavailable engine loops fall back to native audio. Starter and air sounds also require asset permissions. Clips not auditioned.
+
+Catalog source: EPA MY2025 test-car data, https://www.epa.gov/system/files/documents/2026-01/25-testcar-2026-01-21.xlsx
+STG-Fishdih.csv maps presets to source test vehicle IDs. These are vehicle applications, not a claim of unique engine families or gearbox part numbers. Displacement, cylinder count, rated hp, transmission type, gear count and axle ratio as reported. Torque, induction, layouts, individual ratios and shift behavior are gameplay approximations. EPA N/V helps estimate top gear when available. Original V5.2 entries remain illustrative.

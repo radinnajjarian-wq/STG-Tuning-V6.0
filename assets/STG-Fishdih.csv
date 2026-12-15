@@ -1,0 +1,231 @@
+preset,EPA MY2025 test ID,make,model,L,cyl,rated hp,type code,gears,axle ratio
+engine,5723PT5601,Aston Martin,DB12 V8,4,8,680
+engine,370TT7334,Aston Martin,Vanquish,5.2,12,825
+engine,8C35761,BMW,230i xDrive Coupe,2,4,255
+engine,CM75178,BMW,540i xDrive Sedan,3,6,375
+engine,CJ07675,BMW,760i xDrive Sedan,4.4,8,536
+engine,CE59440,BMW,ALPINA B8 Gran Coupe,4.4,8,612
+engine,8D89472,BMW,M2 Coupe,3,6,473
+engine,CM64099,BMW,M3 Competition M xDrive Sedan,3,6,523
+engine,5V77260,BMW,X1 M35i,2,4,312
+engine,2W05544,Mini,Cooper S Convertible,2,4,201
+engine,L7ALF8266,Alfa Romeo,Giulia,2,4,280
+engine,L7RUC2302,Chrysler,Pacifica,3.6,6,287
+engine,L6WDD0457,Dodge,Durango AWD,5.7,8,360
+engine,L1WDE0602,Dodge,Durango SRT AWD,6.2,8,707
+engine,L3GGE4700,Dodge,Hornet AWD,2,4,270
+engine,L3MPJ2081,Jeep,Compass 4X4,2,4,200
+engine,L2WSJ3415,Jeep,Grand Wagoneer 4x4,3,6,510
+engine,V2JLJ9900,Jeep,Wrangler 4dr 4X4,6.4,8,470
+engine,L5DT63544,RAM,1500 RHO 4x4,3,6,540
+engine,301636,Ferrari,12Cilindri Spider,6.5,12,814
+engine,254347,Ferrari,296 GTB,2.9,6,654
+engine,266323,Ferrari,Ferrari Daytona SP3,6.5,12,823
+engine,MLA60016,Ford,Bronco,2.7,6,315
+engine,SLA40016,Ford,Bronco,2.3,4,275
+engine,NLA49896,Ford,BRONCO RAPTOR 4WD,3,6,400
+engine,SHD1-1.5-J-195,Ford,Bronco Sport Sasquatch,1.5,3,181
+engine,RFA00018,Ford,F150 PICKUP 2WD,5,8,400
+engine,NFD1-5.2-J-538,Ford,F150 Raptor R,5.2,8,700
+engine,SZG1-5.2-J-145,Ford,Mustang GTD,5.2,8,800
+engine,13S42538,BUICK,ENCORE GX AWD,1.3,3,155
+engine,20EU24V207,BUICK,ENVISION AWD,2,4,228
+engine,276LDN4836,CADILLAC,CT4 V,2.7,4,320
+engine,366RDS4225,CADILLAC,CT4 V,3.6,6,472
+engine,626SDV4261,CADILLAC,CT5 V,6.2,8,668
+engine,62KLSV6451,CADILLAC,ESCALADE V AWD,6.2,8,682
+engine,27PSB4T369,CHEVROLET,COLORADO 2WD,2.7,4,310
+engine,551SYV3436,CHEVROLET,CORVETTE ZR1,5.5,8,1064
+engine,53KPRVT260,CHEVROLET,SILVERADO 2WD,5.3,8,355
+engine,62KPRVT289,CHEVROLET,SILVERADO 4WD,6.2,8,420
+engine,251RL04202,CHEVROLET,TRAVERSE AWD,2.5,4,328
+engine,EPLM1C,ACURA,INTEGRA,1.5,4,200
+engine,ERPV1M,ACURA,INTEGRA,2,4,320
+engine,EM1A1A,ACURA,MDX AWD,3.5,6,290
+engine,EN1B1A,ACURA,MDX AWD Type-S,3,6,355
+engine,EKYF2A,ACURA,RDX AWD,2,4,272
+engine,ESMD1C,HONDA,CIVIC 4Dr,2,4,150
+engine,EP6V1M,HONDA,CIVIC 5Dr,2,4,315
+engine,IK_U4L3TA013R,Genesis,G70,2.5,4,300
+engine,IK_U5L3TA048A,Genesis,G70,3.3,6,368
+engine,CN7U3G0TD024F,Hyundai,Elantra N,2,4,280
+engine,LX2U4L8GA504A,Hyundai,Palisade,3.8,6,291
+engine,DN8U3H5TD158F,Hyundai,Sonata,2.5,4,290
+engine,4ARTT001,Jaguar,F-PACE SVR,5,8,575
+engine,3ERVOL33,Land Rover,Defender 110,5,8,525
+engine,3KRTT018,LAND ROVER,Range Rover,4.4,8,530
+engine,CL4U5G6TA002F,KIA,K4,1.6,4,190
+engine,EDV-24-EVSA6/2,Lotus,Emira,3.5,6,400
+engine,421478,Maserati,Grancabrio Trofeo,3,6,542
+engine,1EBPYTG2-005,MAZDA,CX-30,2.5,4,227
+engine,4EBH3TG3-019,MAZDA,MAZDA CX-90,3.3,6,340
+engine,4EBPEPUS1-049,MAZDA,MX-5,2,4,181
+engine,C236E30DETC-Z2437-1,Mercedes-Benz,AMG CLE 53 4MATIC+ (convertible),2.999,6,443
+engine,W465E40DETC-Z2512,Mercedes-Benz,AMG G 63,3.982,8,577
+engine,Z223E60TC-Z2513,Mercedes-Benz,S 680 4MATIC Maybach,5.98,12,621
+engine,TFD299,NISSAN,FRONTIER 2WD S,3.8,6,310
+engine,CTBQ81,NISSAN,ROGUE AWD ROCK CREEK,1.5,3,201
+engine,FGBH76,NISSAN,Z NISMO,3,6,420
+engine,ZA9U11EBYYSF76004,Pagani SpA,Utopia,6,12,864
+engine,FE-982GT4RS-MT-22,Porsche,718 Cayman GT4RS,4,6,493
+engine,ECFE-992TS-AT-24,Porsche,911 Turbo S,3.7,6,640
+engine,FE-982S-MT-20,Porsche,Boxster S,2.5,4,350
+engine,PBF-FWA9,SUBARU,ASCENT AWD,2.4,4,260
+engine,24-VJ1A,LEXUS,GX 550,3.445,6,349
+engine,18-UZ1A,LEXUS,LC 500,4.969,8,471
+engine,23-GE2M,TOYOTA,GR COROLLA,1.618,3,300
+engine,RN7F-RS5,Audi,RS 5 Sportback,2.9,6,444
+engine,AU381050930,Audi,RS3,2.5,5,394
+engine,LB744_0005,Lamborghini,Revuelto,6.498,12,814
+engine,VW371040169,Volkswagen,Jetta,1.498,4,158
+engine,202523,Volvo,S60 B5,1.969,4,247
+transmission,ERPV1M,ACURA,INTEGRA,2,4,320,M,6,3.84
+transmission,EM1A1A,ACURA,MDX AWD,3.5,6,290,SA,10,4.17
+transmission,EN1B1A,ACURA,MDX AWD Type-S,3,6,355,SA,10,4.17
+transmission,EKYF2A,ACURA,RDX AWD,2,4,272,SA,10,4.17
+transmission,L7ALF8266,Alfa Romeo,Giulia,2,4,280,A,8,3.15
+transmission,5723PT5601,Aston Martin,DB12 V8,4,8,680,A,8,3.08
+transmission,8841PT8473,Aston Martin,DBX 707,4,8,707,A,9,3.27
+transmission,370TT7334,Aston Martin,Vanquish,5.2,12,825,A,8,2.93
+transmission,6122PT6433,Aston Martin,Vantage,4,8,665,A,8,3.08
+transmission,SA5T-Q3-233,Audi,Q3 quattro,2,4,184,SA,8,3.33
+transmission,SA3H-Q5-785,Audi,Q5 Sportback TFSI quattro,1.984,4,268,AMS,7,5.3
+transmission,RN7F-RS5,Audi,RS 5 Sportback,2.9,6,444,SA,8,3.2
+transmission,RNAT-RS6,Audi,RS 6 Avant,4,8,621,SA,8,3.2
+transmission,RNAV-SQ7,Audi,SQ7,4,8,500,SA,8,3.2
+transmission,CH41672,BMW,840i Convertible,3,6,335,SA,8,2.92
+transmission,8D89472,BMW,M2 Coupe,3,6,473,M,6,3.46
+transmission,8C35762,BMW,M240i Coupe,3,6,382,SA,8,2.81
+transmission,CN42044,BMW,M4 CS Coupe,3,6,543,SA,8,3.15
+transmission,5V77260,BMW,X1 M35i,2,4,312,AMS,7,3.94
+transmission,9E74066,BMW,X3 xDrive30i,2,4,248,SA,8,3.38
+transmission,BY 6360 4 - 0275,Bentley,Bentayga,4,8,542,A,8,3.21
+transmission,BY 6310 5-0228,Bentley,Flying Spur,4,8,771,AMS,8,3.14
+transmission,BG744-PT50 CHIRON R,BUGATTI,Bugatti Pur Sport,7.993,16,1500,AMS,7,2.58
+transmission,13S42538,BUICK,ENCORE GX AWD,1.3,3,155,A,9,3.17
+transmission,20EU24V207,BUICK,ENVISION AWD,2,4,228,SA,9,3.47
+transmission,206RD74708,CADILLAC,CT4,2,4,237,SA,8,2.85
+transmission,306SDV5211,CADILLAC,CT5,3,6,360,SA,10,2.85
+transmission,626SDV4261,CADILLAC,CT5 V,6.2,8,668,M,6,3.73
+transmission,62KLSV6451,CADILLAC,ESCALADE V AWD,6.2,8,682,SA,10,3.23
+transmission,206RZV5417,CADILLAC,XT4 AWD,2,4,235,SA,9,3.47
+transmission,366LNV4734,CADILLAC,XT5 AWD,3.6,6,310,SA,9,3.49
+transmission,27PSB4T369,CHEVROLET,COLORADO 2WD,2.7,4,310,A,8,3.42
+transmission,621RYV2244,CHEVROLET,CORVETTE,6.2,8,495,SA,8,5.17
+transmission,551PYE2173,CHEVROLET,CORVETTE Z06,5.5,8,670,SA,8,5.56
+transmission,551SYV3436,CHEVROLET,CORVETTE ZR1,5.5,8,1064,SA,8,5.56
+transmission,30KPPV1970,CHEVROLET,SILVERADO 2WD,3,6,305,A,10,3.23
+transmission,62KPRVT289,CHEVROLET,SILVERADO 4WD,6.2,8,420,A,10,3.23
+transmission,L7RUC2302,Chrysler,Pacifica,3.6,6,287,A,9,1.56
+transmission,4C9PBPEKXRL561002,Czinger,21C,2.9,8,750,A,7,3.32
+transmission,L6WDD0457,Dodge,Durango AWD,5.7,8,360,A,8,3.09
+transmission,L1WDE0602,Dodge,Durango SRT AWD,6.2,8,707,A,8,3.7
+transmission,L3GGE4700,Dodge,Hornet AWD,2,4,270,A,9,1.79
+transmission,L3GG72812,Dodge,Hornet PHEV AWD,1.3,4,180,A,6,2.59
+transmission,301636,Ferrari,12Cilindri Spider,6.5,12,814,AM,8,3.07
+transmission,254347,Ferrari,296 GTB,2.9,6,654,AMS,8,4.51
+transmission,266323,Ferrari,Ferrari Daytona SP3,6.5,12,823,AM,7,4.38
+transmission,242405,Ferrari,SF90 Spider,3.9,8,770,AM,8,4.51
+transmission,MLA60016,Ford,Bronco,2.7,6,315,SA,10,3.73
+transmission,RGA00079,Ford,Explorer AWD,2.3,4,300,SA,10,3.58
+transmission,RFA00018,Ford,F150 PICKUP 2WD,5,8,400,SA,10,3.15
+transmission,RFA00011,Ford,F150 Raptor,3.5,6,450,SA,10,4.1
+transmission,NFD1-5.2-J-538,Ford,F150 Raptor R,5.2,8,700,SA,10,4.1
+transmission,R5100029,Ford,MUSTANG,2.3,4,310,A,10,3.15
+transmission,251RL04207,GMC,ACADIA AWD,2.5,4,315,A,8,3.49
+transmission,27RV141437,GMC,CANYON 4WD MUD TERRAIN TIRES,2.7,4,310,A,8,3.42
+transmission,53KPRVT288,GMC,SIERRA 2WD,5.3,8,355,A,10,3.23
+transmission,30KPPV1976,GMC,SIERRA 4WD,3,6,305,A,10,3.23
+transmission,151SXV5662,GMC,TERRAIN FWD,1.5,4,175,A,8,3.47
+transmission,IK_U4L3TA013R,Genesis,G70,2.5,4,300,SA,8,3.54
+transmission,RG3U4L5TA137A,Genesis,G80,3.5,6,375,SA,8,3.54
+transmission,RS4U3L5HA187A,Genesis,G90,3.5,6,420,SA,8,3.72
+transmission,JX1U4L5TA541A,Genesis,GV80,3.5,6,409,SA,8,3.91
+transmission,EN4B1M,HONDA,CIVIC 4DR,1.5,4,200,M,6,4.35
+transmission,EP6V1M,HONDA,CIVIC 5Dr,2,4,315,M,6,3.84
+transmission,EHMR4A,HONDA,ODYSSEY FWD,3.5,6,280,SA,10,3.61
+transmission,EPFB2A,HONDA,Pilot AWD,3.5,6,285,SA,10,4.17
+transmission,CN7U1K6GD044F,HYUNDAI,Elantra Hybrid,1.6,4,104,AMS,6,3.23
+transmission,CN7U3G0TD024F,Hyundai,Elantra N,2,4,280,AMS,8,2.71
+transmission,SX2U3G6TA012F,HYUNDAI,Kona,1.6,4,190,SA,8,3.51
+transmission,LX2U4L8GA504A,Hyundai,Palisade,3.8,6,291,SA,8,3.65
+transmission,MX5U4H5TD054A,Hyundai,Santa Fe,2.5,4,281,AMS,8,3.32
+transmission,DN8U3H5G811A,Hyundai,Sonata,2.5,4,191,SA,8,3.51
+transmission,PTLS_203,INEOS Automotive Ltd,Grenadier Fieldmaster,2.998,6,286,SA,8,4.1
+transmission,VQB140,INFINITI,QX80 2WD LUXE,3.5,6,450,SA,9,3.36
+transmission,3BRTT055,Jaguar,F-PACE,2,4,250,SA,8,3.73
+transmission,4ARTT001,Jaguar,F-PACE SVR,5,8,575,SA,8,3.23
+transmission,L3MPJ2081,Jeep,Compass 4X4,2,4,200,A,8,2.37
+transmission,L0JTJ1724,Jeep,Gladiator Pickup 4x4,3.6,6,285,A,8,3.73
+transmission,L2WLX8793,Jeep,Grand Cherokee 4xe,2,4,270,A,8,3.7
+transmission,L1WLT2687,Jeep,Grand Cherokee L 4X2,3.6,6,295,A,8,3.45
+transmission,L2WSJ3415,Jeep,Grand Wagoneer 4x4,3,6,510,A,8,3.92
+transmission,L3WST7328,Jeep,Wagoneer 4x2,3,6,420,A,8,3.55
+transmission,KA4U4G6HA309F,KIA,Carnival Hybrid,1.6,4,178,AMS,6,3.65
+transmission,CL4U5G6TA002F,KIA,K4,1.6,4,190,SA,8,3.37
+transmission,MQ4U4H5TD162A,Kia,Sorento,2.5,4,281,AMS,8,3.32
+transmission,NQ5U3H5GA004F,Kia,Sportage,2.5,4,188,SA,8,3.65
+transmission,ON-U4L8GA001A,Kia,Telluride,3.8,6,291,SA,8,3.65
+transmission,LB744_0005,Lamborghini,Revuelto,6.498,12,814,AMS,8,2.55
+transmission,LB636_27770,Lamborghini,URUS SE,3.996,8,612,AMS,8,2.95
+transmission,3EPTT110,Land Rover,Defender 110,2,4,300,SA,8,4.1
+transmission,3ESTT003,Land Rover,Defender 110 MHEV,3,6,400,SA,8,3.55
+transmission,3ERVOL33,Land Rover,Defender 130,5,8,500,SA,8,3.55
+transmission,3ESVB405,Land Rover,Defender 130 P300 MHEV,3,6,300,SA,8,3.55
+transmission,3ALTT037,Land Rover,Discovery Sport,2,4,240,SA,9,4.54
+transmission,3KRTT018,LAND ROVER,Range Rover,4.4,8,530,SA,8,3.31
+transmission,21-AC2A,LEXUS,IS 300,1.998,4,241,A,8,3.13
+transmission,18-UZ1A,LEXUS,LC 500,4.969,8,471,A,10,2.94
+transmission,21-VF2A,LEXUS,LS 500,3.445,6,416,A,10,2.76
+transmission,24-TZ1A,LEXUS,NX 350 AWD,2.393,4,275,A,8,3.33
+transmission,20-UC1A,LEXUS,RC F,4.969,8,472,A,8,3.13
+transmission,RGL00052,Lincoln,AVIATOR AWD,3,6,400,SA,10,3.58
+transmission,PUL00023,Lincoln,CORSAIR AWD,2,4,250,A,8,3.81
+transmission,EDV-24-EVSA6/2,Lotus,Emira,3.5,6,400,SA,6,3.69
+transmission,421478,Maserati,Grancabrio Trofeo,3,6,542,A,8,3.09
+transmission,380672,Maserati,Granturismo Modena,3,6,483,A,8,3.09
+transmission,737814,Maserati,Grecale Modena,2,4,325,A,8,3.27
+transmission,368233,Maserati,Grecale Trofeo,3,6,523,A,8,3.7
+transmission,364457,Maserati,MC20,3,6,621,SA,8,5.17
+transmission,1EBPYTG2-005,MAZDA,CX-30,2.5,4,227,A,6,3.84
+transmission,4EBPYUKG2-041,MAZDA,MAZDA CX-5,2.5,4,187,A,6,4.62
+transmission,4EBH3TG2-017,MAZDA,MAZDA CX-90,3.3,6,280,A,8,3.69
+transmission,4EBPEPUS1-049,MAZDA,MX-5,2,4,181,A,6,3.58
+transmission,W206E20DETC-Z2529,Mercedes-Benz,AMG C 63 S E PERFORMANCE,1.991,4,469,A,9,3.27
+transmission,C236E30DETC-Z2437-1,Mercedes-Benz,AMG CLE 53 4MATIC+ (convertible),2.999,6,443,A,9,3.27
+transmission,V167E40DETC-Z2531,Mercedes-Benz,AMG GLE 63 S 4MATIC+,3.982,8,603,A,9,3.45
+transmission,W206E20DETC-Z2522,Mercedes-Benz,C 300,1.999,4,255,A,9,2.65
+transmission,V223E30DETC-Z2523,Mercedes-Benz,S 580 e 4MATIC,2.999,6,362,A,9,2.65
+transmission,2V87458,Mini,Cooper Convertible,2,4,161,AMS,7,3.47
+transmission,2W05544,Mini,Cooper S Convertible,2,4,201,AMS,7,3.47
+transmission,2V87476,Mini,JCW Convertible,2,4,228,AMS,7,3.68
+transmission,7M61513,Mini,JCW Countryman ALL4,2,4,312,AMS,7,3.94
+transmission,VRB134,NISSAN,ARMADA 2WD PLATINUM RESERVE,3.5,6,425,SA,9,3.36
+transmission,TFD299,NISSAN,FRONTIER 2WD S,3.8,6,310,SA,9,3.69
+transmission,GRC221,NISSAN,PATHFINDER 2WD SV,3.5,6,284,SA,9,4.33
+transmission,FGB744,NISSAN,Z BASE,3,6,400,M,6,3.54
+transmission,FGBH76,NISSAN,Z NISMO,3,6,420,SA,9,3.13
+transmission,ZA9U11EBYYSF76004,Pagani SpA,Utopia,6,12,864,AMS,7,1.91
+transmission,FE-982GTS-MT-21,Porsche,718 Cayman GTS 4.0,4,6,394,M,6,3.89
+transmission,FE-982-MT-23,Porsche,Boxster,2,4,300,M,6,3.89
+transmission,FE-982S-MT-20,Porsche,Boxster S,2.5,4,350,M,6,3.89
+transmission,FE-9YAS-25,Porsche,Cayenne S,4,8,468,SA,8,3.21
+transmission,FE-972-AT-24,Porsche,Panamera,2.9,6,348,AMS,8,3.36
+transmission,L9DT10128,RAM,1500 4X2,3.6,6,305,A,8,3.21
+transmission,L5DT63544,RAM,1500 RHO 4x4,3,6,540,A,8,3.92
+transmission,3ALTT037,Range Rover,Evoque,2,4,249,SA,9,4.54
+transmission,U220031,Rolls Royce,Black Badge Cullinan,6.7,12,591,SA,8,2.81
+transmission,NBF-MZ42,SUBARU,BRZ,2.4,4,228,SA,6,3.91
+transmission,25-TN2A,TOYOTA,4RUNNER 2WD,2.393,4,278,A,8,3.58
+transmission,20-AV1A,TOYOTA,CAMRY AWD LE/SE,2.487,4,202,A,8,3.18
+transmission,23-GE2M,TOYOTA,GR COROLLA,1.618,3,300,M,6,3.45
+transmission,23-TU2A,TOYOTA,HIGHLANDER,2.393,4,264,A,8,3.33
+transmission,24-TN1M,TOYOTA,TACOMA 4WD,2.393,4,270,M,6,4.3
+transmission,VW416150021,Volkswagen,Atlas Cross Sport,1.984,4,270,SA,8,3.51
+transmission,VW416150015,Volkswagen,Atlas Peak Edition,2,4,270,SA,8,3.53
+transmission,VW371050075,Volkswagen,GLI,2,4,228,M,6,2.62
+transmission,VW38004-0068,Volkswagen,Golf R,1.984,4,315,AMS,7,4.47
+transmission,VW336350653,Volkswagen,Tiguan,2,4,201,SA,8,3.65
+transmission,202523,Volvo,S60 B5,1.969,4,247,SA,8,3.08
+transmission,202213,Volvo,S60 T8 AWD Recharge Extended Range,1.969,4,312,SA,8,3.08
+transmission,202526,Volvo,S90 B6 AWD,1.969,4,295,SA,8,3.2
